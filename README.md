@@ -1,5 +1,5 @@
 # KikoScript_Keyboard-and-Typeface
-**The script has undergone a few changes that have not been reflected in the keyboard file yet. Update coming soon**
+**The script has undergone a few changes that have not been reflected in the Microsoft keyboard file yet. Update coming soon**
 
 The Kiko script keyboard and typeface file
 
