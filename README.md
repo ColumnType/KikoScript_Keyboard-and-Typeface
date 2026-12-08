@@ -18,7 +18,6 @@ For Windows, follow these instructions:
 <img width="500" alt="Image 3" src="https://github.com/user-attachments/assets/f86bc352-bb04-4312-9096-99f12afdd77a" />
 <img width="500" alt="Image 4" src="https://github.com/user-attachments/assets/72f3f8ac-328a-43a7-8d51-e41bf54dee3e" />
 <img width="500" alt="Image 5" src="https://github.com/user-attachments/assets/a0b336b5-c3e4-4365-989a-46d0e155f76d" />
-
-<img width="2250" height="2813" alt="Using the kiko keyboard" src="https://github.com/user-attachments/assets/d09b89e6-507d-43b0-8fc8-c2cd99dddb89" />
+<img width="500" alt="Using the kiko keyboard" src="https://github.com/user-attachments/assets/d09b89e6-507d-43b0-8fc8-c2cd99dddb89" />
 
 
