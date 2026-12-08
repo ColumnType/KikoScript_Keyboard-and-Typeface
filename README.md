@@ -14,6 +14,6 @@ For Windows, follow these instructions:
 **Please note: the Universal keyboard excludes certain additional marks related to punctuation *(when the shift alt/option key is pressed)*. Unfortunately, this issue cannot currently be resolved, as it stems from a limitation within the Keyman software.**
 
 
-<img width="500" alt="Using the kiko keyboard" src="https://github.com/user-attachments/assets/d09b89e6-507d-43b0-8fc8-c2cd99dddb89" />
+<img width="1000" alt="Using the kiko keyboard" src="https://github.com/user-attachments/assets/d09b89e6-507d-43b0-8fc8-c2cd99dddb89" />
 
 
